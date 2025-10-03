@@ -1,12 +1,10 @@
-# 📝 To-Do List App
-
-Simple and responsive To-Do List app made using HTML, CSS, and JavaScript.
+# InspireMe - Random Quote Generator
+A simple JavaScript project that displays motivational quotes with a button click.
 
 ## Features
-- Add, check, and delete tasks
-- Auto-saves using localStorage
-- Clean and responsive design
+- Shows a random quote on button click
+- Responsive design
+- Interactive and easy to use
 
-## How to Run
-1. Open `index.html` in your browser
-2. Start adding tasks!
+## Tech Stack
+HTML | CSS | JavaScript
